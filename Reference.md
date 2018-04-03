@@ -34,11 +34,11 @@ orchestratorInstance.switchOrganizationUnitId(5);
 ### Generic HTTP methods
 
 ```Javascript
-orchestratorInstance.get(path: string, query: Object, function(err: Error, res: Object);
-orchestratorInstance.post(path: string, data: Object, function(err: Error, res: Object);
-orchestratorInstance.put(path: string, data: Object, function(err: Error, res: Object);
-orchestratorInstance.patch(path: string, data: Object, function(err: Error, res: Object);
-orchestratorInstance.delete(path: string, function(err: Error, res: Object);
+orchestratorInstance.get(path: string, query: Object, function(err: Error, res: Object));
+orchestratorInstance.post(path: string, data: Object, function(err: Error, res: Object));
+orchestratorInstance.put(path: string, data: Object, function(err: Error, res: Object));
+orchestratorInstance.patch(path: string, data: Object, function(err: Error, res: Object));
+orchestratorInstance.delete(path: string, function(err: Error, res: Object));
 
 // Example
 orchestratorInstance.get(
