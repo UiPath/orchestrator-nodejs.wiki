@@ -57,7 +57,7 @@ orchestratorInstance.get(
 
 The helpers for each API version can be accessed through properties of your Orchestrator instance.
 
-Version 2 (`v2` property) [reference]:(Version2)
+Version 2 (`v2` property) [reference](Version2)
 
 Remark: you can also consult the swagger reference on platform.uipath.com:
 https://platform.uipath.com/swagger/ui/index
