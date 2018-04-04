@@ -53,3 +53,16 @@ orchestratorInstance.get(
 );
 ```
 
+### API helpers
+
+The helpers for each API version can be accessed through properties of your Orchestrator instance.
+
+Version 2 (`v2` property) [reference]:(Version2)
+
+Remark: you can also consult the swagger reference on platform.uipath.com:
+https://platform.uipath.com/swagger/ui/index
+
+### Other
+
+Note that the current token is stored in the private `_credentials` (string) property.
+It may come in handy if you want to bypass the login in some cases.
